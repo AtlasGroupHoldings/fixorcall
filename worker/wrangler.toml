@@ -1,0 +1,17 @@
+name = "fixorcall-scan"
+main = "worker.js"
+compatibility_date = "2026-11-01"
+
+[vars]
+ALLOWED_ORIGIN = "https://atlasgroupholdings.github.io"
+FREE_SCANS = "3"
+DAILY_IP_LIMIT = "15"
+MODEL = "claude-sonnet-4-5"
+
+# Create with: npx wrangler kv namespace create FOC_KV  (then paste the id below)
+[[kv_namespaces]]
+binding = "FOC_KV"
+id = "PASTE_KV_ID_HERE"
+
+# Secrets (never commit): npx wrangler secret put ANTHROPIC_API_KEY
+#                         npx wrangler secret put STATS_KEY   (any long random string; used by the weekly scorecard)
