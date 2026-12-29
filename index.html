@@ -100,9 +100,7 @@ footer{border-top:1px solid var(--line)}footer a{color:var(--ink)}
 <div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="pwT"><div class="card">
   <h2 id="pwT" style="margin:0;font-size:28px">You're out of free scans</h2>
   <div class="plans">
-    <a class="plan" data-plan="pack" href="#"><b>5 scans</b><span class="p">$2.99</span><span class="d">Never expire. Good for a one-off problem.</span></a>
-    <a class="plan best" data-plan="pro" href="#"><b>Fix or Call Pro</b><span class="p">$5.99/mo</span><span class="d">Unlimited scans, saved home history, PDF report to show a contractor or landlord.</span></a>
-    <a class="plan" data-plan="report" href="#"><b>Pro report</b><span class="p">$4.99</span><span class="d">One detailed write-up with photos, for insurance, a landlord or a home sale.</span></a>
+    <a class="plan best" data-plan="pro" href="#"><b>Fix or Call Pro</b><span class="p">$4.99/mo</span><span class="d">Unlimited scans, saved home history, PDF report to show a contractor or landlord. Cancel any time.</span></a>
   </div>
   <p class="small" id="payNote"></p>
   <div class="cta"><button class="btn alt" id="close" type="button">Close</button></div>
@@ -112,7 +110,7 @@ footer{border-top:1px solid var(--line)}footer a{color:var(--ink)}
 {
 // ---- settings (filled in at launch) ----
 const SCAN_URL = "https://fixorcall-scan.nicholas-aac.workers.dev";            // e.g. https://fixorcall-scan.<account>.workers.dev
-const PAY = { pack: "", pro: "", report: "" }; // Stripe Payment Links (Approvals #46)
+const PAY = { pro: "" }; // Stripe Payment Link, $4.99/mo (Approvals #430, #463)
 const QUOTE_URL = "https://m.me/61592922827773"; // Blitz Home Services (Buffalo area)
 // ----------------------------------------
 const $=id=>document.getElementById(id);
